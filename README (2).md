@@ -1,6 +1,6 @@
 # HW1: прогноз цены подержанных авто
 
-**Файлы:** `HW1_Regression_with.ipynb` (EDA, предобработка, модели), `model.pkl` (пайплайн: медианы + StandardScaler + OHE + Ridge).
+**Файлы:** `HW1_Regression_with_inference_base (1).ipynb` (EDA, предобработка, модели), `model.pkl` (пайплайн: медианы + StandardScaler + OHE + Ridge).
 
 ## Что сделано
 
